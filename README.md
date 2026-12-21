@@ -10,6 +10,14 @@
   The same extension also works in <b>Chrome</b>, <b>Edge</b>, <b>Brave</b> and <b>Firefox</b>.
 </p>
 
+<p align="center">
+  <a href="https://github.com/abukashem05/clean-feed/releases/latest/download/Clean-Feed-mac.zip">
+    <img src="https://img.shields.io/badge/Download_for_Mac-Free-e6211b?style=for-the-badge&logo=apple&logoColor=white" alt="Download Clean Feed for Mac" height="44">
+  </a>
+  <br>
+  <sub>macOS 13 or newer · Safari · <a href="#install-on-a-mac-safari">How to install</a> · <a href="https://github.com/abukashem05/clean-feed/releases">All versions</a></sub>
+</p>
+
 ---
 
 ## What it blocks
@@ -31,16 +39,19 @@ Each one has its own switch in the toolbar icon.
 
 ## Install on a Mac (Safari)
 
-1. Download **`Clean-Feed-X.Y.Z-mac.zip`** from the [latest release](../../releases/latest), unzip it, and move **Clean Feed.app** to **Applications**.
-2. Open it. *If macOS says it can't be opened, right-click it → **Open** → **Open**.*
-3. In Safari: **Settings → Advanced** → tick **Show features for web developers**, then **Develop → Allow Unsigned Extensions**.
-4. In the Clean Feed app, click **Open Safari Settings…**, tick **Clean Feed**, and allow it on YouTube, Instagram and Facebook.
+1. **[Download Clean Feed for Mac](https://github.com/abukashem05/clean-feed/releases/latest/download/Clean-Feed-mac.zip)**. It unzips itself in your Downloads folder.
+2. Drag **Clean Feed** into your **Applications** folder, then open it.
+   *If macOS says it can't verify the app, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Clean Feed. This is needed only once.*
+3. In Safari, open **Settings → Advanced** and tick **Show features for web developers**. Then open the new **Developer** tab and tick **Allow unsigned extensions**.
+4. In the Clean Feed app, click **Open Safari Settings…**, tick **Clean Feed**, and choose **Always Allow on Every Website**.
 
-> Until the app is signed with an Apple Developer ID, Safari turns off "Allow Unsigned Extensions" each time it quits, so repeat step 3 after restarting Safari.
+That's it. Click the red Clean Feed icon in Safari's toolbar to choose what to block.
+
+> Until Clean Feed is signed with an Apple Developer ID, Safari turns off "Allow unsigned extensions" each time it quits, so you'll repeat step 3 after restarting Safari.
 
 ## Install in Chrome, Edge, Brave or Firefox
 
-Download **`Clean-Feed-Chrome-Firefox.zip`** from the [latest release](../../releases/latest) and unzip it.
+**[Download Clean-Feed-Chrome-Firefox.zip](https://github.com/abukashem05/clean-feed/releases/latest/download/Clean-Feed-Chrome-Firefox.zip)** and unzip it.
 
 * **Chrome / Edge / Brave:** open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, pick the folder.
 * **Firefox 140+:** open `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** → pick the zip.
@@ -54,7 +65,7 @@ git clone https://github.com/abukashem05/clean-feed.git
 cd clean-feed
 npm install
 npm run check        # lint + tests
-npm run build:mac    # → build/Clean Feed.app and dist/Clean-Feed-X.Y.Z-mac.zip
+npm run build:mac    # → build/Clean Feed.app and dist/Clean-Feed-mac.zip
 npm run package      # → dist/Clean-Feed-Chrome-Firefox.zip
 ```
 

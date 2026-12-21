@@ -66,5 +66,5 @@ codesign "${OPTS[@]}" "$APP"
 codesign --verify --deep --strict "$APP"
 
 mkdir -p dist
-ditto -c -k --keepParent "$APP" "dist/Clean-Feed-$VERSION-mac.zip"
-echo "✓ Built $APP (v$VERSION) → dist/Clean-Feed-$VERSION-mac.zip"
+ditto -c -k --keepParent "$APP" "dist/Clean-Feed-mac.zip"
+echo "✓ Built $APP (v$VERSION) → dist/Clean-Feed-mac.zip"
