@@ -1,0 +1,32 @@
+name: An ad or Short got through
+description: Something should have been blocked but wasn't
+labels: [selector-update]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What got through?
+      options: [Video ad, Banner or in-feed ad, Shorts, Adult content]
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes:
+      label: Which page?
+      description: e.g. home page, search results, a watch page (no personal links please)
+    validations: { required: true }
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Safari 26.2 on macOS 26
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: Shown at the bottom of the extension's popup
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: A screenshot helps. If you can, right-click the item → Inspect and paste the element's tag name.

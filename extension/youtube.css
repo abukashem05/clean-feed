@@ -1,0 +1,49 @@
+/* ---------- Shorts ---------- */
+html:not(.ytc-off-shorts) ytd-reel-shelf-renderer,
+html:not(.ytc-off-shorts) ytd-rich-shelf-renderer[is-shorts],
+html:not(.ytc-off-shorts) ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html:not(.ytc-off-shorts) ytd-rich-section-renderer:has([is-shorts]),
+html:not(.ytc-off-shorts) grid-shelf-view-model,
+html:not(.ytc-off-shorts) ytm-shorts-lockup-view-model,
+html:not(.ytc-off-shorts) ytm-shorts-lockup-view-model-v2,
+html:not(.ytc-off-shorts) ytd-video-renderer:has(a[href^="/shorts/"]),
+html:not(.ytc-off-shorts) ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html:not(.ytc-off-shorts) ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html:not(.ytc-off-shorts) ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html:not(.ytc-off-shorts) ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html:not(.ytc-off-shorts) ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+html:not(.ytc-off-shorts) yt-chip-cloud-chip-renderer:has([title="Shorts"]),
+html:not(.ytc-off-shorts) yt-tab-shape[tab-title="Shorts"],
+html:not(.ytc-off-shorts) ytd-reel-video-renderer,
+html:not(.ytc-off-shorts) ytd-shorts {
+  display: none !important;
+}
+
+/* ---------- Ads ---------- */
+html:not(.ytc-off-ads) ytd-ad-slot-renderer,
+html:not(.ytc-off-ads) ytd-in-feed-ad-layout-renderer,
+html:not(.ytc-off-ads) ytd-banner-promo-renderer,
+html:not(.ytc-off-ads) ytd-promoted-sparkles-web-renderer,
+html:not(.ytc-off-ads) ytd-promoted-video-renderer,
+html:not(.ytc-off-ads) ytd-display-ad-renderer,
+html:not(.ytc-off-ads) ytd-companion-slot-renderer,
+html:not(.ytc-off-ads) ytd-action-companion-ad-renderer,
+html:not(.ytc-off-ads) ytd-player-legacy-desktop-watch-ads-renderer,
+html:not(.ytc-off-ads) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+html:not(.ytc-off-ads) ytd-statement-banner-renderer,
+html:not(.ytc-off-ads) ytd-video-masthead-ad-v3-renderer,
+html:not(.ytc-off-ads) ytd-primetime-promo-renderer,
+html:not(.ytc-off-ads) ytd-search-pyv-renderer,
+html:not(.ytc-off-ads) ytd-merch-shelf-renderer,
+html:not(.ytc-off-ads) ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+html:not(.ytc-off-ads) ytd-rich-section-renderer:has(ytd-statement-banner-renderer),
+html:not(.ytc-off-ads) #masthead-ad,
+html:not(.ytc-off-ads) #player-ads,
+html:not(.ytc-off-ads) #panels > ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+html:not(.ytc-off-ads) .ytp-ad-overlay-container,
+html:not(.ytc-off-ads) .ytp-ad-image-overlay,
+html:not(.ytc-off-ads) .ytp-ad-text-overlay,
+html:not(.ytc-off-ads) .ytd-mealbar-promo-renderer,
+html:not(.ytc-off-ads) tp-yt-paper-dialog:has(ytd-enforcement-message-view-model) {
+  display: none !important;
+}

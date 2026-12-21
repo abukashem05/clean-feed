@@ -1,0 +1,8 @@
+/* Facebook: Reels */
+html:not(.ytc-off-facebook) a[href="/reel/"],
+html:not(.ytc-off-facebook) a[href^="https://www.facebook.com/reel/?"],
+html:not(.ytc-off-facebook) a[href="https://www.facebook.com/reel/"],
+html:not(.ytc-off-facebook) div[aria-label="Reels"],
+html:not(.ytc-off-facebook) div[aria-label="Reels and short videos"] {
+  display: none !important;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Clean Feed</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="28" height="28">
+    <div>
+      <h1>Clean Feed</h1>
+      <p id="summary" class="summary">&nbsp;</p>
+    </div>
+  </header>
+  <section>
+    <h2><span class="badge" style="--c:#ff0033">▶</span>YouTube</h2>
+    <label class="row" for="blockShorts"><span class="txt">Block Shorts</span><input type="checkbox" role="switch" id="blockShorts"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockAds"><span class="txt">Block ads</span><input type="checkbox" role="switch" id="blockAds"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="restrictedMode"><span class="txt">Hide adult content<small>Restricted Mode</small></span><input type="checkbox" role="switch" id="restrictedMode"><i class="sw" aria-hidden="true"></i></label>
+  </section>
+  <section>
+    <h2><span class="badge" style="--c:#d62976">◎</span>Instagram</h2>
+    <label class="row" for="instagramReels"><span class="txt">Block Reels</span><input type="checkbox" role="switch" id="instagramReels"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockInstagram"><span class="txt">Block Instagram<small>The whole site</small></span><input type="checkbox" role="switch" id="blockInstagram"><i class="sw" aria-hidden="true"></i></label>
+  </section>
+  <section>
+    <h2><span class="badge" style="--c:#1877f2">f</span>Facebook</h2>
+    <label class="row" for="facebookReels"><span class="txt">Block Reels</span><input type="checkbox" role="switch" id="facebookReels"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockFacebook"><span class="txt">Block Facebook<small>The whole site</small></span><input type="checkbox" role="switch" id="blockFacebook"><i class="sw" aria-hidden="true"></i></label>
+  </section>
+  <section>
+    <h2><span class="badge" style="--c:#636366">✦</span>Other sites</h2>
+    <label class="row" for="blockTiktok"><span class="txt">TikTok</span><input type="checkbox" role="switch" id="blockTiktok"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockX"><span class="txt">X (Twitter)</span><input type="checkbox" role="switch" id="blockX"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockReddit"><span class="txt">Reddit</span><input type="checkbox" role="switch" id="blockReddit"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockSnapchat"><span class="txt">Snapchat</span><input type="checkbox" role="switch" id="blockSnapchat"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockThreads"><span class="txt">Threads</span><input type="checkbox" role="switch" id="blockThreads"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockPinterest"><span class="txt">Pinterest</span><input type="checkbox" role="switch" id="blockPinterest"><i class="sw" aria-hidden="true"></i></label>
+    <label class="row" for="blockLinkedin"><span class="txt">LinkedIn</span><input type="checkbox" role="switch" id="blockLinkedin"><i class="sw" aria-hidden="true"></i></label>
+  </section>
+  <footer>
+    <span>Open tabs reload when you change a switch.</span>
+    <span id="version"></span>
+  </footer>
+  <script src="lib.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

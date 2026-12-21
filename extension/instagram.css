@@ -1,0 +1,6 @@
+/* Instagram: Reels */
+html:not(.ytc-off-instagram) a[href="/reels/"],
+html:not(.ytc-off-instagram) a[href^="/reels/?"],
+html:not(.ytc-off-instagram) div:has(> a[href="/reels/"]) {
+  display: none !important;
+}

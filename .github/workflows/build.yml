@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint and test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+
+      - name: Tag matches manifest version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          MANIFEST=$(node -p "require('./extension/manifest.json').version")
+          PKG=$(node -p "require('./package.json').version")
+          TAG="${GITHUB_REF_NAME#v}"
+          echo "tag=$TAG manifest=$MANIFEST package=$PKG"
+          [ "$TAG" = "$MANIFEST" ] && [ "$TAG" = "$PKG" ]
+
+  build:
+    name: Build packages
+    needs: check
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package for Chrome / Edge / Firefox
+        run: ./scripts/package-extension.sh
+
+      - name: Build Mac app (with Safari extension)
+        run: ./scripts/build-mac-app.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: youtube-cleaner
+          path: dist/*.zip
+          if-no-files-found: error
+
+  release:
+    name: Publish release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: youtube-cleaner
+          path: dist
+      - name: Checksums
+        run: cd dist && shasum -a 256 *.zip > SHA256SUMS.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true

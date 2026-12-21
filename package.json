@@ -1,0 +1,32 @@
+{
+  "name": "clean-feed",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Mac app and browser extension that blocks YouTube Shorts and ads, Instagram Reels and Facebook Reels, and filters adult content.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "lint": "eslint . && web-ext lint --source-dir extension --self-hosted",
+    "check": "npm run lint && npm test",
+    "package": "./scripts/package-extension.sh",
+    "build:mac": "./scripts/build-mac-app.sh"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "web-ext": "^8.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Mir Abu Kashem Farig",
+  "homepage": "https://github.com/abukashem05/clean-feed",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abukashem05/clean-feed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abukashem05/clean-feed/issues"
+  }
+}
